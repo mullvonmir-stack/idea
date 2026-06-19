@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Reverse Scheduler – Dein Lernplan",
   description:
-    "Minimalistischer Reverse-Scheduler fuer Studierende. Berechne deinen Lernplan rueckwaerts vom Klausurdatum – lokal, offline und ohne externe APIs.",
+    "Minimalistischer Reverse-Scheduler für Studierende. Berechne deinen Lernplan rückwärts vom Klausurdatum – lokal, offline und ohne externe APIs.",
 };
 
 export const viewport: Viewport = {

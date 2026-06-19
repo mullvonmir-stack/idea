@@ -17,6 +17,18 @@ einen maßgeschneiderten Lernplan – rein mathematisch, vollständig lokal und
 - **Fortschritts-Tracking**: Themen abhaken, Fortschrittsbalken in Salbeigrün.
 - **localStorage**: Module und Pläne überleben einen Page-Refresh.
 
+## Vorschau
+
+| Modul + Lernplan | Risiko-Warnung | Leerzustand |
+| --- | --- | --- |
+| ![Hauptansicht mit Lernplan](docs/screenshot-main.png) | ![Risiko-Warnung bei straffem Zeitplan](docs/screenshot-risk.png) | ![Leerzustand](docs/screenshot-empty.png) |
+
+Der vollständige Plan inkl. der freigehaltenen Puffer-Wochen:
+![Vollständiger Lernplan](docs/screenshot-plan.png)
+
+> Die Screenshots wurden mit [`scripts/screenshot.js`](scripts/screenshot.js)
+> automatisch aus der laufenden App erzeugt (Headless-Chromium).
+
 ## Tech-Stack
 
 - [Next.js 14](https://nextjs.org/) (App Router, `'use client'`)

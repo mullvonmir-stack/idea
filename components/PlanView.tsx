@@ -84,7 +84,7 @@ export default function PlanView({ module, plan, onToggleTopic }: PlanViewProps)
 
       {outdated && (
         <Notice tone="ink" icon={<RefreshCw className="h-4 w-4" />}>
-          Die Themen wurden seit der letzten Generierung geaendert. Generiere den
+          Die Themen wurden seit der letzten Generierung geändert. Generiere den
           Plan neu, um ihn zu aktualisieren.
         </Notice>
       )}

@@ -28,11 +28,11 @@ export default function MainContent({
             <CalendarRange className="h-7 w-7 text-ink/60" />
           </div>
           <h2 className="text-xl font-semibold text-ink">
-            Plane rueckwaerts vom Klausurtag
+            Plane rückwärts vom Klausurtag
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-ink/50">
             Lege ein Modul an, trage Klausurdatum, Lernzeit und Themen ein – und
-            erhalte einen massgeschneiderten Wochenplan. Alles bleibt lokal in
+            erhalte einen maßgeschneiderten Wochenplan. Alles bleibt lokal in
             deinem Browser.
           </p>
           <button

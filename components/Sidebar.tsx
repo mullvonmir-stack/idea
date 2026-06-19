@@ -87,7 +87,7 @@ export default function Sidebar({
                       ? "text-cream hover:bg-cream/20"
                       : "text-ink/50 hover:bg-ink/10"
                   }`}
-                  aria-label="Modul loeschen"
+                  aria-label="Modul löschen"
                 >
                   <Trash2 className="h-4 w-4" />
                 </button>

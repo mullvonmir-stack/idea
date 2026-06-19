@@ -10,7 +10,7 @@ const MS_PER_WEEK = 7 * MS_PER_DAY;
 export const RISK_THRESHOLD_HOURS = 2;
 
 export const RISK_MESSAGE =
-  "Achtung: Sehr straffer Zeitplan – Erhoehtes Risiko. Fokus auf Kern-Themen setzen!";
+  "Achtung: Sehr straffer Zeitplan – Erhöhtes Risiko. Fokus auf Kern-Themen setzen!";
 
 export const BUFFER_LABEL = "Active Recall & Intensiv-Wiederholung";
 

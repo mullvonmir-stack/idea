@@ -103,7 +103,7 @@ export default function ModuleForm({
       {/* Verfuegbare Zeit pro Woche */}
       <Field
         icon={<Clock className="h-3.5 w-3.5" />}
-        label="Verfuegbare Zeit pro Woche"
+        label="Verfügbare Zeit pro Woche"
       >
         <div className="flex items-center gap-4">
           <input
@@ -127,7 +127,7 @@ export default function ModuleForm({
       {/* Themenbloecke */}
       <Field
         icon={<Hash className="h-3.5 w-3.5" />}
-        label="Themenbloecke (Enter zum Hinzufuegen)"
+        label="Themenblöcke (Enter zum Hinzufügen)"
       >
         <div className="rounded-xl border border-ink/15 bg-white p-2.5 focus-within:border-ink/40">
           {module.topics.length > 0 && (
@@ -153,7 +153,7 @@ export default function ModuleForm({
             value={topicDraft}
             onChange={(e) => setTopicDraft(e.target.value)}
             onKeyDown={handleTopicKey}
-            placeholder="Thema eingeben und Enter druecken…"
+            placeholder="Thema eingeben und Enter drücken…"
             className="w-full bg-transparent px-1 py-1 text-sm text-ink placeholder:text-ink/30 focus:outline-none"
           />
         </div>
@@ -170,7 +170,7 @@ export default function ModuleForm({
         </button>
         {module.topics.length === 0 && (
           <span className="text-xs text-ink/40">
-            Tipp: Fuege Themenbloecke hinzu fuer einen genaueren Plan.
+            Tipp: Füge Themenblöcke hinzu für einen genaueren Plan.
           </span>
         )}
       </div>
